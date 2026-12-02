@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    driver-class-name: ${db.driver}
+    url: ${db.url}
+    username: ${db.username}
+    password: ${db.password}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format-sql: true
+  liquibase:
+    enabled: true
+    change-log: classpath:db/master/db.changelog-master.yaml
+logging:
+  level:
+    com.demo: DEBUG

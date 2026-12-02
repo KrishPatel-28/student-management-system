@@ -1,0 +1,11 @@
+spring:
+  config:
+    import: 
+      - classpath:message.yaml
+      - classpath:swagger.properties
+  application:
+    name: practice_project	
+  profiles:
+    active: ${profile}
+server:
+  port: 8080

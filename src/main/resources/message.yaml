@@ -1,0 +1,7 @@
+db:
+  url: jdbc:postgresql://localhost:5432/student_management_system
+  username: postgres
+  password: root
+  driver: org.postgresql.Driver
+  
+profile: dev
