@@ -2,7 +2,6 @@
 
 A RESTful backend application built with **Spring Boot 4.2.0**, **Java 21**, and **PostgreSQL** for managing students, academic departments, and residential addresses. The project implements clean layered architecture, Liquibase database migrations, dual internal/public identifiers (`Long` + `UUID`), multi-language error/validation messaging (i18n), and externalized OpenAPI/Swagger documentation.
 
-
 ---
 
 ## Tech Stack
